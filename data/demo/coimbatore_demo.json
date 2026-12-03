@@ -1,0 +1,30 @@
+{
+  "description": "Realistic demo scenario for Coimbatore, Tamil Nadu. Names are fictional; coordinates are real neighbourhood locations. Times are minutes relative to the moment the demo is loaded, so the data is always 'fresh'.",
+  "depot": {"name": "ShareAPlate Hub, Gandhipuram", "lat": 11.0168, "lon": 76.9558},
+  "donors": [
+    {"name": "RS Puram Veg Restaurant", "lat": 11.0089, "lon": 76.9497, "food_type": "Veg", "quantity": 120, "expiry_in_min": 300, "pickup_in_min": 150},
+    {"name": "Peelamedu College Hostel Mess", "lat": 11.0247, "lon": 77.0028, "food_type": "Veg", "quantity": 180, "expiry_in_min": 240, "pickup_in_min": 120},
+    {"name": "Race Course Hotel Banquet", "lat": 11.0016, "lon": 76.9762, "food_type": "NonVeg", "quantity": 90, "expiry_in_min": 200, "pickup_in_min": 100},
+    {"name": "Gandhipuram Wedding Hall", "lat": 11.0183, "lon": 76.9725, "food_type": "Veg", "quantity": 180, "expiry_in_min": 270, "pickup_in_min": 120},
+    {"name": "Saravanampatti IT Park Cafeteria", "lat": 11.078, "lon": 77.0006, "food_type": "Veg", "quantity": 70, "expiry_in_min": 180, "pickup_in_min": 90},
+    {"name": "Avinashi Road Biryani House", "lat": 11.027, "lon": 77.023, "food_type": "NonVeg", "quantity": 60, "expiry_in_min": 150, "pickup_in_min": 75},
+    {"name": "Town Hall Sweet & Snacks", "lat": 10.9947, "lon": 76.9601, "food_type": "Veg", "quantity": 40, "expiry_in_min": 480, "pickup_in_min": 240},
+    {"name": "Singanallur Corporate Event", "lat": 11.0007, "lon": 77.0274, "food_type": "NonVeg", "quantity": 110, "expiry_in_min": 210, "pickup_in_min": 90},
+    {"name": "Vadavalli Temple Annadhanam", "lat": 11.0255, "lon": 76.905, "food_type": "Veg", "quantity": 150, "expiry_in_min": 360, "pickup_in_min": 180},
+    {"name": "Kalapatti Engineering Hostel", "lat": 11.07, "lon": 77.04, "food_type": "Veg", "quantity": 85, "expiry_in_min": 55, "pickup_in_min": 30},
+    {"name": "Ganapathy Catering Service", "lat": 11.04, "lon": 76.979, "food_type": "NonVeg", "quantity": 75, "expiry_in_min": 260, "pickup_in_min": 130},
+    {"name": "Ukkadam Bakery (yesterday's batch)", "lat": 10.9925, "lon": 76.958, "food_type": "Veg", "quantity": 30, "expiry_in_min": -60, "pickup_in_min": -120}
+  ],
+  "ngos": [
+    {"name": "Ukkadam Night Shelter", "lat": 10.9925, "lon": 76.9614, "required_quantity": 200, "food_preference": "Any", "storage_capacity": 200, "urgency": 5},
+    {"name": "Peelamedu Children's Home", "lat": 11.0258, "lon": 77.0157, "required_quantity": 90, "food_preference": "Veg", "storage_capacity": 100, "urgency": 4},
+    {"name": "Saibaba Colony Elders Home", "lat": 11.0236, "lon": 76.9447, "required_quantity": 60, "food_preference": "Veg", "storage_capacity": 80, "urgency": 3},
+    {"name": "Podanur Community Kitchen", "lat": 10.973, "lon": 76.988, "required_quantity": 260, "food_preference": "Any", "storage_capacity": 250, "urgency": 4},
+    {"name": "Sundarapuram Women's Shelter", "lat": 10.958, "lon": 76.97, "required_quantity": 90, "food_preference": "Any", "storage_capacity": 90, "urgency": 5},
+    {"name": "Thudiyalur Orphanage", "lat": 11.08, "lon": 76.94, "required_quantity": 100, "food_preference": "Veg", "storage_capacity": 100, "urgency": 3},
+    {"name": "Ramanathapuram Street Food Drive", "lat": 10.999, "lon": 76.998, "required_quantity": 150, "food_preference": "NonVeg", "storage_capacity": 140, "urgency": 2},
+    {"name": "Kovaipudur Old Age Home", "lat": 10.944, "lon": 76.92, "required_quantity": 50, "food_preference": "Veg", "storage_capacity": 60, "urgency": 2},
+    {"name": "Kuniyamuthur Migrant Workers Camp", "lat": 10.96, "lon": 76.95, "required_quantity": 180, "food_preference": "Any", "storage_capacity": 170, "urgency": 4},
+    {"name": "Ondipudur Rehabilitation Centre", "lat": 11.0, "lon": 77.05, "required_quantity": 60, "food_preference": "Any", "storage_capacity": 50, "urgency": 3}
+  ]
+}

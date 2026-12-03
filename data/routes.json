@@ -1,0 +1,805 @@
+{
+  "algorithm": "min_cost_flow",
+  "parameters": {
+    "depot": {
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    "return_to_depot": true,
+    "service_minutes": 5.0,
+    "speed_kmh": 25.0,
+    "start_time": "2026-11-05T13:41",
+    "vehicle_capacity": 300,
+    "vehicles": 4
+  },
+  "routes": [
+    {
+      "distance_km": 36.737779150596396,
+      "duration_minutes": 128.1706699617207,
+      "late_stops": 0,
+      "meals_delivered": 285,
+      "nearest_neighbour_km": 40.79865529248979,
+      "path": [
+        [
+          11.0168,
+          76.9558
+        ],
+        [
+          11.0089,
+          76.9497
+        ],
+        [
+          10.9947,
+          76.9601
+        ],
+        [
+          11.0016,
+          76.9762
+        ],
+        [
+          10.999,
+          76.998
+        ],
+        [
+          11.0007,
+          77.0274
+        ],
+        [
+          10.999,
+          76.998
+        ],
+        [
+          10.973,
+          76.988
+        ],
+        [
+          10.958,
+          76.97
+        ],
+        [
+          10.96,
+          76.95
+        ],
+        [
+          10.9925,
+          76.9614
+        ],
+        [
+          10.9947,
+          76.9601
+        ],
+        [
+          11.0168,
+          76.9558
+        ]
+      ],
+      "stops": [
+        {
+          "arrival": "2026-11-05T13:41",
+          "label": "Depot",
+          "lat": 11.0168,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9558,
+          "quantity": 0,
+          "type": "depot"
+        },
+        {
+          "arrival": "2026-11-05T13:44",
+          "donor_name": "RS Puram Veg Restaurant",
+          "label": "RS Puram Veg Restaurant",
+          "lat": 11.0089,
+          "late": false,
+          "load_after": 95,
+          "lon": 76.9497,
+          "ngo_name": "Kuniyamuthur Migrant Workers Camp",
+          "quantity": 95,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T13:56",
+          "donor_name": "Town Hall Sweet & Snacks",
+          "label": "Town Hall Sweet & Snacks",
+          "lat": 10.9947,
+          "late": false,
+          "load_after": 130,
+          "lon": 76.9601,
+          "ngo_name": "Ukkadam Night Shelter",
+          "quantity": 35,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T13:56",
+          "donor_name": "Town Hall Sweet & Snacks",
+          "label": "Town Hall Sweet & Snacks",
+          "lat": 10.9947,
+          "late": false,
+          "load_after": 135,
+          "lon": 76.9601,
+          "ngo_name": "Sundarapuram Women's Shelter",
+          "quantity": 5,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:06",
+          "donor_name": "Race Course Hotel Banquet",
+          "label": "Race Course Hotel Banquet",
+          "lat": 11.0016,
+          "late": false,
+          "load_after": 225,
+          "lon": 76.9762,
+          "ngo_name": "Ukkadam Night Shelter",
+          "quantity": 90,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:29",
+          "donor_name": "Singanallur Corporate Event",
+          "label": "Singanallur Corporate Event",
+          "lat": 11.0007,
+          "late": false,
+          "load_after": 285,
+          "lon": 77.0274,
+          "ngo_name": "Ramanathapuram Street Food Drive",
+          "quantity": 60,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:44",
+          "donor_name": "Singanallur Corporate Event",
+          "label": "Ramanathapuram Street Food Drive",
+          "lat": 10.999,
+          "late": false,
+          "load_after": 225,
+          "lon": 76.998,
+          "ngo_name": "Ramanathapuram Street Food Drive",
+          "quantity": 60,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:07",
+          "donor_name": "Town Hall Sweet & Snacks",
+          "label": "Sundarapuram Women's Shelter",
+          "lat": 10.958,
+          "late": false,
+          "load_after": 220,
+          "lon": 76.97,
+          "ngo_name": "Sundarapuram Women's Shelter",
+          "quantity": 5,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:19",
+          "donor_name": "RS Puram Veg Restaurant",
+          "label": "Kuniyamuthur Migrant Workers Camp",
+          "lat": 10.96,
+          "late": false,
+          "load_after": 125,
+          "lon": 76.95,
+          "ngo_name": "Kuniyamuthur Migrant Workers Camp",
+          "quantity": 95,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:35",
+          "donor_name": "Race Course Hotel Banquet",
+          "label": "Ukkadam Night Shelter",
+          "lat": 10.9925,
+          "late": false,
+          "load_after": 35,
+          "lon": 76.9614,
+          "ngo_name": "Ukkadam Night Shelter",
+          "quantity": 90,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:35",
+          "donor_name": "Town Hall Sweet & Snacks",
+          "label": "Ukkadam Night Shelter",
+          "lat": 10.9925,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9614,
+          "ngo_name": "Ukkadam Night Shelter",
+          "quantity": 35,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:49",
+          "label": "Depot",
+          "lat": 11.0168,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9558,
+          "quantity": 0,
+          "type": "depot"
+        }
+      ],
+      "two_opt_improvements": 4,
+      "vehicle_id": 1
+    },
+    {
+      "distance_km": 52.61927519694045,
+      "duration_minutes": 161.28626047074795,
+      "late_stops": 0,
+      "meals_delivered": 290,
+      "nearest_neighbour_km": 42.260926326282984,
+      "path": [
+        [
+          11.0168,
+          76.9558
+        ],
+        [
+          11.04,
+          76.979
+        ],
+        [
+          11.0247,
+          77.0028
+        ],
+        [
+          11.027,
+          77.023
+        ],
+        [
+          10.999,
+          76.998
+        ],
+        [
+          11.0007,
+          77.0274
+        ],
+        [
+          11.0,
+          77.05
+        ],
+        [
+          10.999,
+          76.998
+        ],
+        [
+          11.0016,
+          76.9762
+        ],
+        [
+          11.0183,
+          76.9725
+        ],
+        [
+          11.0016,
+          76.9762
+        ],
+        [
+          10.973,
+          76.988
+        ],
+        [
+          10.9925,
+          76.9614
+        ],
+        [
+          10.9947,
+          76.9601
+        ],
+        [
+          11.0168,
+          76.9558
+        ]
+      ],
+      "stops": [
+        {
+          "arrival": "2026-11-05T13:41",
+          "label": "Depot",
+          "lat": 11.0168,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9558,
+          "quantity": 0,
+          "type": "depot"
+        },
+        {
+          "arrival": "2026-11-05T14:09",
+          "donor_name": "Avinashi Road Biryani House",
+          "label": "Avinashi Road Biryani House",
+          "lat": 11.027,
+          "late": false,
+          "load_after": 60,
+          "lon": 77.023,
+          "ngo_name": "Ramanathapuram Street Food Drive",
+          "quantity": 60,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:27",
+          "donor_name": "Avinashi Road Biryani House",
+          "label": "Ramanathapuram Street Food Drive",
+          "lat": 10.999,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.998,
+          "ngo_name": "Ramanathapuram Street Food Drive",
+          "quantity": 60,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T14:42",
+          "donor_name": "Singanallur Corporate Event",
+          "label": "Singanallur Corporate Event",
+          "lat": 11.0007,
+          "late": false,
+          "load_after": 50,
+          "lon": 77.0274,
+          "ngo_name": "Ondipudur Rehabilitation Centre",
+          "quantity": 50,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:55",
+          "donor_name": "Singanallur Corporate Event",
+          "label": "Ondipudur Rehabilitation Centre",
+          "lat": 11.0,
+          "late": false,
+          "load_after": 0,
+          "lon": 77.05,
+          "ngo_name": "Ondipudur Rehabilitation Centre",
+          "quantity": 50,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:31",
+          "donor_name": "Gandhipuram Wedding Hall",
+          "label": "Gandhipuram Wedding Hall",
+          "lat": 11.0183,
+          "late": false,
+          "load_after": 20,
+          "lon": 76.9725,
+          "ngo_name": "Ukkadam Night Shelter",
+          "quantity": 20,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T15:31",
+          "donor_name": "Gandhipuram Wedding Hall",
+          "label": "Gandhipuram Wedding Hall",
+          "lat": 11.0183,
+          "late": false,
+          "load_after": 180,
+          "lon": 76.9725,
+          "ngo_name": "Podanur Community Kitchen",
+          "quantity": 160,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T15:52",
+          "donor_name": "Gandhipuram Wedding Hall",
+          "label": "Podanur Community Kitchen",
+          "lat": 10.973,
+          "late": false,
+          "load_after": 20,
+          "lon": 76.988,
+          "ngo_name": "Podanur Community Kitchen",
+          "quantity": 160,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T16:09",
+          "donor_name": "Gandhipuram Wedding Hall",
+          "label": "Ukkadam Night Shelter",
+          "lat": 10.9925,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9614,
+          "ngo_name": "Ukkadam Night Shelter",
+          "quantity": 20,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T16:22",
+          "label": "Depot",
+          "lat": 11.0168,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9558,
+          "quantity": 0,
+          "type": "depot"
+        }
+      ],
+      "two_opt_improvements": 2,
+      "vehicle_id": 2
+    },
+    {
+      "distance_km": 27.53834128968843,
+      "duration_minutes": 91.0920190922916,
+      "late_stops": 0,
+      "meals_delivered": 235,
+      "nearest_neighbour_km": 27.53834128968843,
+      "path": [
+        [
+          11.0168,
+          76.9558
+        ],
+        [
+          11.04,
+          76.979
+        ],
+        [
+          11.0247,
+          77.0028
+        ],
+        [
+          11.0258,
+          77.0157
+        ],
+        [
+          10.999,
+          76.998
+        ],
+        [
+          10.973,
+          76.988
+        ],
+        [
+          10.9925,
+          76.9614
+        ],
+        [
+          10.9947,
+          76.9601
+        ],
+        [
+          11.0168,
+          76.9558
+        ]
+      ],
+      "stops": [
+        {
+          "arrival": "2026-11-05T13:41",
+          "label": "Depot",
+          "lat": 11.0168,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9558,
+          "quantity": 0,
+          "type": "depot"
+        },
+        {
+          "arrival": "2026-11-05T13:52",
+          "donor_name": "Ganapathy Catering Service",
+          "label": "Ganapathy Catering Service",
+          "lat": 11.04,
+          "late": false,
+          "load_after": 55,
+          "lon": 76.979,
+          "ngo_name": "Ukkadam Night Shelter",
+          "quantity": 55,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:07",
+          "donor_name": "Peelamedu College Hostel Mess",
+          "label": "Peelamedu College Hostel Mess",
+          "lat": 11.0247,
+          "late": false,
+          "load_after": 145,
+          "lon": 77.0028,
+          "ngo_name": "Peelamedu Children's Home",
+          "quantity": 90,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:07",
+          "donor_name": "Peelamedu College Hostel Mess",
+          "label": "Peelamedu College Hostel Mess",
+          "lat": 11.0247,
+          "late": false,
+          "load_after": 235,
+          "lon": 77.0028,
+          "ngo_name": "Podanur Community Kitchen",
+          "quantity": 90,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:16",
+          "donor_name": "Peelamedu College Hostel Mess",
+          "label": "Peelamedu Children's Home",
+          "lat": 11.0258,
+          "late": false,
+          "load_after": 145,
+          "lon": 77.0157,
+          "ngo_name": "Peelamedu Children's Home",
+          "quantity": 90,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T14:42",
+          "donor_name": "Peelamedu College Hostel Mess",
+          "label": "Podanur Community Kitchen",
+          "lat": 10.973,
+          "late": false,
+          "load_after": 55,
+          "lon": 76.988,
+          "ngo_name": "Podanur Community Kitchen",
+          "quantity": 90,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T14:58",
+          "donor_name": "Ganapathy Catering Service",
+          "label": "Ukkadam Night Shelter",
+          "lat": 10.9925,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9614,
+          "ngo_name": "Ukkadam Night Shelter",
+          "quantity": 55,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:12",
+          "label": "Depot",
+          "lat": 11.0168,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9558,
+          "quantity": 0,
+          "type": "depot"
+        }
+      ],
+      "two_opt_improvements": 0,
+      "vehicle_id": 3
+    },
+    {
+      "distance_km": 67.82977905080888,
+      "duration_minutes": 202.79146972298622,
+      "late_stops": 0,
+      "meals_delivered": 265,
+      "nearest_neighbour_km": 77.52734514241472,
+      "path": [
+        [
+          11.0168,
+          76.9558
+        ],
+        [
+          11.0089,
+          76.9497
+        ],
+        [
+          11.0255,
+          76.905
+        ],
+        [
+          11.0236,
+          76.9447
+        ],
+        [
+          11.04,
+          76.979
+        ],
+        [
+          11.078,
+          77.0006
+        ],
+        [
+          11.08,
+          76.94
+        ],
+        [
+          11.0236,
+          76.9447
+        ],
+        [
+          11.0089,
+          76.9497
+        ],
+        [
+          10.9925,
+          76.958
+        ],
+        [
+          10.958,
+          76.97
+        ],
+        [
+          10.973,
+          76.988
+        ],
+        [
+          10.999,
+          76.998
+        ],
+        [
+          11.0016,
+          76.9762
+        ],
+        [
+          11.0183,
+          76.9725
+        ],
+        [
+          11.0168,
+          76.9558
+        ]
+      ],
+      "stops": [
+        {
+          "arrival": "2026-11-05T13:41",
+          "label": "Depot",
+          "lat": 11.0168,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9558,
+          "quantity": 0,
+          "type": "depot"
+        },
+        {
+          "arrival": "2026-11-05T13:44",
+          "donor_name": "RS Puram Veg Restaurant",
+          "label": "RS Puram Veg Restaurant",
+          "lat": 11.0089,
+          "late": false,
+          "load_after": 25,
+          "lon": 76.9497,
+          "ngo_name": "Sundarapuram Women's Shelter",
+          "quantity": 25,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:06",
+          "donor_name": "Vadavalli Temple Annadhanam",
+          "label": "Vadavalli Temple Annadhanam",
+          "lat": 11.0255,
+          "late": false,
+          "load_after": 55,
+          "lon": 76.905,
+          "ngo_name": "Thudiyalur Orphanage",
+          "quantity": 30,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:06",
+          "donor_name": "Vadavalli Temple Annadhanam",
+          "label": "Vadavalli Temple Annadhanam",
+          "lat": 11.0255,
+          "late": false,
+          "load_after": 115,
+          "lon": 76.905,
+          "ngo_name": "Sundarapuram Women's Shelter",
+          "quantity": 60,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:06",
+          "donor_name": "Vadavalli Temple Annadhanam",
+          "label": "Vadavalli Temple Annadhanam",
+          "lat": 11.0255,
+          "late": false,
+          "load_after": 175,
+          "lon": 76.905,
+          "ngo_name": "Saibaba Colony Elders Home",
+          "quantity": 60,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:37",
+          "donor_name": "Ganapathy Catering Service",
+          "label": "Ganapathy Catering Service",
+          "lat": 11.04,
+          "late": false,
+          "load_after": 195,
+          "lon": 76.979,
+          "ngo_name": "Ramanathapuram Street Food Drive",
+          "quantity": 20,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T14:57",
+          "donor_name": "Saravanampatti IT Park Cafeteria",
+          "label": "Saravanampatti IT Park Cafeteria",
+          "lat": 11.078,
+          "late": false,
+          "load_after": 265,
+          "lon": 77.0006,
+          "ngo_name": "Thudiyalur Orphanage",
+          "quantity": 70,
+          "type": "pickup"
+        },
+        {
+          "arrival": "2026-11-05T15:23",
+          "donor_name": "Saravanampatti IT Park Cafeteria",
+          "label": "Thudiyalur Orphanage",
+          "lat": 11.08,
+          "late": false,
+          "load_after": 195,
+          "lon": 76.94,
+          "ngo_name": "Thudiyalur Orphanage",
+          "quantity": 70,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:23",
+          "donor_name": "Vadavalli Temple Annadhanam",
+          "label": "Thudiyalur Orphanage",
+          "lat": 11.08,
+          "late": false,
+          "load_after": 165,
+          "lon": 76.94,
+          "ngo_name": "Thudiyalur Orphanage",
+          "quantity": 30,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T15:48",
+          "donor_name": "Vadavalli Temple Annadhanam",
+          "label": "Saibaba Colony Elders Home",
+          "lat": 11.0236,
+          "late": false,
+          "load_after": 105,
+          "lon": 76.9447,
+          "ngo_name": "Saibaba Colony Elders Home",
+          "quantity": 60,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T16:17",
+          "donor_name": "RS Puram Veg Restaurant",
+          "label": "Sundarapuram Women's Shelter",
+          "lat": 10.958,
+          "late": false,
+          "load_after": 80,
+          "lon": 76.97,
+          "ngo_name": "Sundarapuram Women's Shelter",
+          "quantity": 25,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T16:17",
+          "donor_name": "Vadavalli Temple Annadhanam",
+          "label": "Sundarapuram Women's Shelter",
+          "lat": 10.958,
+          "late": false,
+          "load_after": 20,
+          "lon": 76.97,
+          "ngo_name": "Sundarapuram Women's Shelter",
+          "quantity": 60,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T16:40",
+          "donor_name": "Ganapathy Catering Service",
+          "label": "Ramanathapuram Street Food Drive",
+          "lat": 10.999,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.998,
+          "ngo_name": "Ramanathapuram Street Food Drive",
+          "quantity": 20,
+          "type": "delivery"
+        },
+        {
+          "arrival": "2026-11-05T17:04",
+          "label": "Depot",
+          "lat": 11.0168,
+          "late": false,
+          "load_after": 0,
+          "lon": 76.9558,
+          "quantity": 0,
+          "type": "depot"
+        }
+      ],
+      "two_opt_improvements": 6,
+      "vehicle_id": 4
+    }
+  ],
+  "runtime_ms": 2.8079,
+  "summary": {
+    "distance_saved_km": 179.4345415596277,
+    "late_stops": 0,
+    "longest_route_minutes": 202.79146972298622,
+    "nearest_neighbour_km": 188.12526805087592,
+    "separate_trips_km": 364.15971624766183,
+    "shipments": 18,
+    "total_distance_km": 184.72517468803414,
+    "total_duration_minutes": 583.3404192477465,
+    "vehicles_used": 4
+  }
+}

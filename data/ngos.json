@@ -1,0 +1,102 @@
+[
+  {
+    "food_preference": "Any",
+    "id": 1,
+    "lat": 10.9925,
+    "lon": 76.9614,
+    "name": "Ukkadam Night Shelter",
+    "required_quantity": 200,
+    "storage_capacity": 200,
+    "urgency": 5
+  },
+  {
+    "food_preference": "Veg",
+    "id": 2,
+    "lat": 11.0258,
+    "lon": 77.0157,
+    "name": "Peelamedu Children's Home",
+    "required_quantity": 90,
+    "storage_capacity": 100,
+    "urgency": 4
+  },
+  {
+    "food_preference": "Veg",
+    "id": 3,
+    "lat": 11.0236,
+    "lon": 76.9447,
+    "name": "Saibaba Colony Elders Home",
+    "required_quantity": 60,
+    "storage_capacity": 80,
+    "urgency": 3
+  },
+  {
+    "food_preference": "Any",
+    "id": 4,
+    "lat": 10.973,
+    "lon": 76.988,
+    "name": "Podanur Community Kitchen",
+    "required_quantity": 260,
+    "storage_capacity": 250,
+    "urgency": 4
+  },
+  {
+    "food_preference": "Any",
+    "id": 5,
+    "lat": 10.958,
+    "lon": 76.97,
+    "name": "Sundarapuram Women's Shelter",
+    "required_quantity": 90,
+    "storage_capacity": 90,
+    "urgency": 5
+  },
+  {
+    "food_preference": "Veg",
+    "id": 6,
+    "lat": 11.08,
+    "lon": 76.94,
+    "name": "Thudiyalur Orphanage",
+    "required_quantity": 100,
+    "storage_capacity": 100,
+    "urgency": 3
+  },
+  {
+    "food_preference": "NonVeg",
+    "id": 7,
+    "lat": 10.999,
+    "lon": 76.998,
+    "name": "Ramanathapuram Street Food Drive",
+    "required_quantity": 150,
+    "storage_capacity": 140,
+    "urgency": 2
+  },
+  {
+    "food_preference": "Veg",
+    "id": 8,
+    "lat": 10.944,
+    "lon": 76.92,
+    "name": "Kovaipudur Old Age Home",
+    "required_quantity": 50,
+    "storage_capacity": 60,
+    "urgency": 2
+  },
+  {
+    "food_preference": "Any",
+    "id": 9,
+    "lat": 10.96,
+    "lon": 76.95,
+    "name": "Kuniyamuthur Migrant Workers Camp",
+    "required_quantity": 180,
+    "storage_capacity": 170,
+    "urgency": 4
+  },
+  {
+    "food_preference": "Any",
+    "id": 10,
+    "lat": 11.0,
+    "lon": 77.05,
+    "name": "Ondipudur Rehabilitation Centre",
+    "required_quantity": 60,
+    "storage_capacity": 50,
+    "urgency": 3
+  }
+]
